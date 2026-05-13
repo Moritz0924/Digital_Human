@@ -1,0 +1,10 @@
+export type FrontendSessionStatus =
+  | 'idle'
+  | 'creating'
+  | 'connecting'
+  | 'connected'
+  | 'listening'
+  | 'thinking'
+  | 'speaking'
+  | 'closed'
+  | 'failed'
